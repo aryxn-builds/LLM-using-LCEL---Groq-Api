@@ -7,3 +7,6 @@ langchain_huggingface
 langchain-groq
 langchain_core
 streamlit
+fastapi
+uvicorn
+chromadb
